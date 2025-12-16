@@ -1,8 +1,11 @@
+
 #ifndef __GF3D_GLTF_PARSE_H__
 #define __GF3D_GLTF_PARSE_H__
 
 #include "simple_json.h"
 #include "gfc_types.h"
+#include "gfc_list.h"
+#include "gfc_text.h"
 
 typedef enum
 {
@@ -14,12 +17,11 @@ typedef enum
     G_CT_float = 5126
 }GLTF_componentType;
 
-typedef struct
-{
+typedef struct {
     SJson *json;
-    GFC_List  *buffers;
+    GFC_List *buffers;
     GFC_TextLine filename;
-}GLTF;
+} GLTF;
 
 /**
  * @brief load and decode the binary data from an embedded gltf file
@@ -38,7 +40,7 @@ GLTF *gf3d_gltf_load(const char *filename);
  * @param count [output] this will be populated with the number of items
  * @return the name of the type, or NULL if this fails
  */
-const char *gf3d_gltf_accessor_get_details(GLTF* gltf,Uint32 accessorIndex, int *bufferIndex, int *count);
+const char *gf3d_gltf_accessor_get_details(GLTF *gltf, Uint32 accessorIndex, int *bufferIndex, int *count);
 
 /**
  * @brief get the data from a buffer view in the gltf
@@ -46,7 +48,7 @@ const char *gf3d_gltf_accessor_get_details(GLTF* gltf,Uint32 accessorIndex, int 
  * @param viewIndex which buffer view to extract with
  * @param buffer [output] make sure you have enough space.  Get the details from gf3d_gltf_accessor_get_details
  */
-void gf3d_gltf_get_buffer_view_data(GLTF *gltf,Uint32 viewIndex,char *buffer);
+void gf3d_gltf_get_buffer_view_data(GLTF *gltf, Uint32 viewIndex, char *buffer);
 
 /**
  * @brief free the decoded gltf file data and the json.

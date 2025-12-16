@@ -62,3 +62,6 @@ test
 compile_shaders.bat
 
 Project Deliv.txt
+
+*.blend
+*.blend1

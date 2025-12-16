@@ -1,0 +1,35 @@
+# Blender 5.0.0 MTL File: 'snowglobemap.blend'
+# www.blender.org
+
+newmtl Globe
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.100000
+d 1.000000
+illum 2
+map_Kd baked_textures/Globe-Base_color.png
+map_Ns baked_textures/Globe-Roughness.png
+map_Ke baked_textures/Globe-Emission.png
+map_Bump -bm 1.000000 baked_textures/Globe-Normal.png
+
+newmtl House
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd baked_textures/House-Base_color.png
+map_Ns baked_textures/House-Roughness.png
+map_Ke baked_textures/House-Emission.png
+map_Bump -bm 1.000000 baked_textures/House-Normal.png
+
+newmtl Terrain
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd baked_textures/Terrain-Base_color.png
+map_Ns baked_textures/Terrain-Roughness.png
+map_Ke baked_textures/Terrain-Emission.png
+map_Bump -bm 1.000000 baked_textures/Terrain-Normal.png

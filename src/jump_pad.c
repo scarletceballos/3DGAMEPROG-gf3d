@@ -10,7 +10,7 @@ void jump_pad_spawn_all(float minX, float maxX, float minY, float maxY, float ma
         slog("[JUMP PAD] (spawn_all) minX=%.2f maxX=%.2f minY=%.2f maxY=%.2f", minX, maxX, minY, maxY);
     // Debug: print map floor Z and map mesh bounds Z
     if (g_map_mesh_debug) {
-        slog("[DEBUG] map_floor_z=%.3f, map mesh bounds.z=%.3f, bounds.d=%.3f, bounds.z+bounds.d=%.3f", map_floor_z, g_map_mesh_debug->bounds.z, g_map_mesh_debug->bounds.d, g_map_mesh_debug->bounds.z + g_map_mesh_debug->bounds.d);
+        // slog("[DEBUG] map_floor_z=%.3f, map mesh bounds.z=%.3f, bounds.d=%.3f, bounds.z+bounds.d=%.3f", map_floor_z, g_map_mesh_debug->bounds.z, g_map_mesh_debug->bounds.d, g_map_mesh_debug->bounds.z + g_map_mesh_debug->bounds.d);
     } else {
         slog("[DEBUG] map_floor_z=%.3f, map mesh debug pointer is NULL", map_floor_z);
     }
@@ -22,7 +22,7 @@ void jump_pad_spawn_all(float minX, float maxX, float minY, float maxY, float ma
         float meshMinZ = padMesh->bounds.z;
         // Only spawn random jump pads
         float padHeight = padMesh->bounds.d;
-        float manualOffset = 8.20f; // <-- Edit this value to adjust pad height above floor
+        float manualOffset = 6.20f; // <-- Edit this value to adjust pad height above floor
         // Static variable to track last spawn time
         static float last_spawn_time = 0.0f;
         float now = SDL_GetTicks() / 1000.0f;
@@ -45,7 +45,7 @@ void jump_pad_spawn_all(float minX, float maxX, float minY, float maxY, float ma
         if (pad_count < 3 && (now - last_spawn_time >= 3.2f || last_spawn_time == 0.0f)) {
             float randX = minX + ((float)rand() / RAND_MAX) * (maxX - minX);
             float randY = minY + ((float)rand() / RAND_MAX) * (maxY - minY);
-            float padZ = map_floor_z + (padHeight * padScale * 0.5f) + manualOffset;
+            float padZ = map_floor_z;
             Entity* padEntity = entity_new();
             if (padEntity) {
                 char name[16];
@@ -130,5 +130,39 @@ void jump_pad_think(Entity* self) {
     if (now - spawn_time >= 25.0f) {
         self->_inuse = 0;
         slog("[JUMP PAD] AUTO-DESTROYED after 25s: %s at (%.2f, %.2f, %.2f)", self->name, self->position.x, self->position.y, self->position.z);
+        return;
+    }
+
+    // Endless reuse: if a bounceable entity is standing on the pad (XY inside, Z near top, vel.z <= 0), launch it
+    Entity* ents = entity_system_get_all_entities();
+    Uint32 max = entity_system_get_count();
+
+    float minX = self->bounds.x;
+    float maxX = self->bounds.x + self->bounds.w;
+    float minY = self->bounds.y;
+    float maxY = self->bounds.y + self->bounds.h;
+    float topZ = self->bounds.z + self->bounds.d;
+    float triggerZTolerance = 0.25f;  // small tolerance around pad top
+    for (Uint32 i = 0; i < max; ++i) {
+        if (!ents[i]._inuse) continue;
+        // skip pads
+        if (strncmp(ents[i].name, "jump_pad", 8) == 0) continue;
+        int is_player = (strncmp(ents[i].name, "monster", 7) == 0);
+        int is_guy = (strncmp(ents[i].name, "guy", 3) == 0);
+        int is_bounceable = (is_player || is_guy);
+        if (!is_bounceable) continue;
+
+        float ex = ents[i].position.x;
+        float ey = ents[i].position.y;
+        float ez = ents[i].position.z;
+        if (ex >= minX && ex <= maxX && ey >= minY && ey <= maxY) {
+            // Standing on or descending onto pad top
+            if (ez <= topZ + triggerZTolerance && ents[i].velocity.z <= 0.0f) {
+                ents[i].velocity.z = 8.0f;
+                // Optional: add a small upward position nudge to ensure separation
+                ents[i].position.z = topZ + 0.05f;
+                slog("[JUMP PAD] Re-trigger launch: %s at (%.2f, %.2f, %.2f)", ents[i].name, ex, ey, ez);
+            }
+        }
     }
 }

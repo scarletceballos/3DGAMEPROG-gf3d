@@ -1,8 +1,10 @@
 #include "people.h"
+#include "guy_wander.h"
 #include "simple_logger.h"
 #include <stdlib.h>
 
 void people_spawn_all(float minX, float maxX, float minY, float maxY, float map_floor_z, Texture* tempTexture) {
+    extern int g_total_people_spawned;
     Mesh* guyMesh = gf3d_mesh_load("models/people/guy.obj");
     if (guyMesh) {
         // Calculate Z offset so feet are on the floor
@@ -18,7 +20,7 @@ void people_spawn_all(float minX, float maxX, float minY, float maxY, float map_
 
         // No center guy; only spawn random guys
         // Spawn all guys randomly, with color/size variety and improved collision
-        for (int i = 0; i < 10; ++i) {
+        for (int i = 0; i < 15; ++i) {
             float randX = minX + ((float)rand() / RAND_MAX) * (maxX - minX);
             float randY = minY + ((float)rand() / RAND_MAX) * (maxY - minY);
             Entity* guyEntity = entity_new();
@@ -33,6 +35,7 @@ void people_spawn_all(float minX, float maxX, float minY, float maxY, float map_
                 guyEntity->scale = gfc_vector3d(scale, scale, scale);
                 guyEntity->position = gfc_vector3d(randX, randY, g_map_floor_z - (meshMinZ * scale));
                 guyEntity->rotation = gfc_vector3d(0, 0, 0);
+                guyEntity->custom_float1 = g_map_floor_z - (meshMinZ * scale); // Store floor Z for gravity clamping
                 // Color variety: red, green, blue
                 GFC_Color colors[3] = {gfc_color(1,0.3f,0.3f,1), gfc_color(0.3f,1,0.3f,1), gfc_color(0.3f,0.3f,1,1)};
                 guyEntity->color = colors[i % 3];
@@ -44,10 +47,20 @@ void people_spawn_all(float minX, float maxX, float minY, float maxY, float map_
                 float boxVerticalOffset = guyEntity->scale.z * 0.5f;
                 gfc_box_translate_local(&guyEntity->bounds, guyEntity->position.x, guyEntity->position.y, guyEntity->position.z + boxVerticalOffset);
                 slog("Guy%d entity created at (%.2f, %.2f, %.2f) scale=%.2f color=(%.2f,%.2f,%.2f) bounds=[%.2f %.2f %.2f %.2f %.2f %.2f]", i+1, randX, randY, guyEntity->position.z, scale, guyEntity->color.r, guyEntity->color.g, guyEntity->color.b, guyEntity->bounds.x, guyEntity->bounds.y, guyEntity->bounds.z, guyEntity->bounds.w, guyEntity->bounds.h, guyEntity->bounds.d);
+                g_total_people_spawned++;
+                // Set health for people entities
+                guyEntity->health = 1; // People have 1 health, die in one hit
+
+                // Add wandering movement
+                GuyWanderData* wander = calloc(1, sizeof(GuyWanderData));
+                wander->wander_last_update = SDL_GetTicks();
+                guyEntity->data = wander;
+                guyEntity->think = guy_wander_think;
+                guyEntity->doGenericUpdate = 1;
             } else {
                 slog("Failed to allocate guy%d entity", i+1);
             }
-        }
+    } // end for
     } else {
         slog("Failed to load guy mesh");
     }

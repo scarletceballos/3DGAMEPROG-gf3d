@@ -1,0 +1,33 @@
+{
+    "level": {
+        "name": "Example Custom Level",
+        "author": "Player",
+        "baseMap": "MAP_GRASSLAND",
+        "entities": [
+            {
+                "type": "house",
+                "position": [10.0, 15.0, 1.45],
+                "rotation": [0.0, 0.0, 0.0],
+                "scale": [9.5, 9.5, 10.5],
+                "color": [0.8, 0.3, 0.3, 1.0],
+                "model": "models/houses/house2.obj"
+            },
+            {
+                "type": "guy",
+                "position": [-10.0, 10.0, 1.45],
+                "rotation": [0.0, 0.0, 0.0],
+                "scale": [4.0, 4.0, 4.0],
+                "color": [0.3, 1.0, 0.3, 1.0],
+                "model": "models/people/guy.obj"
+            },
+            {
+                "type": "jump_pad",
+                "position": [0.0, 0.0, 1.45],
+                "rotation": [0.0, 0.0, 0.0],
+                "scale": [1.5, 1.5, 1.5],
+                "color": [1.0, 0.5, 0.0, 1.0],
+                "model": "models/primitives/cube.obj"
+            }
+        ]
+    }
+}

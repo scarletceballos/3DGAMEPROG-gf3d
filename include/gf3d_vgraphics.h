@@ -13,12 +13,15 @@
 //Choosing whether to use discrete [1] or integrated graphics [0]
 //NOTE: make this configurable
 
+
+#define MAX_BONES 64 // Set to your desired bone count
 typedef struct
 {
     GFC_Matrix4 model;
     GFC_Matrix4 view;
     GFC_Matrix4 proj;
-}ModelViewProjection;
+    GFC_Matrix4 bones[MAX_BONES];
+} ModelViewProjection;
 
 /**
  * @brief init Vulkan / SDL, setup device and initialize infrastructure for 3d graphics
@@ -61,7 +64,7 @@ VkExtent2D gf3d_vgraphics_get_view_extent();
 /**
  * @brief get the screen extent as a 2d gfc_vector
  */
-GFC_Vector2D gf3d_vgraphics_get_view_extent_as_vector2d();
+GFC_Vector2D gf3d_vgraphics_get_view_extent_as_vector2d(void);
 
 /**
  * @brief get the screen extent as a 2d gfc_vector
@@ -72,7 +75,7 @@ GFC_Vector2D gf3d_vgraphics_get_resolution();
  * @brief get the SDL window handle for runtime operations (for fullscreen toggle)
  * @return the main SDL_Window or NULL if not initialized
  */
-SDL_Window* gf3d_vgraphics_get_window();
+SDL_Window *gf3d_vgraphics_get_window(void);
 
 /**
  * @brief translate a 3D position to the corresponding screen position

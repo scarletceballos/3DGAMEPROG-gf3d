@@ -2,7 +2,7 @@
 #include "physics.h"
 #include "space.h"
 #include "body.h"
-#include "entity.h"
+#include "../include/entity.h"
 #include "gf3d_mesh.h"
 #include "gfc_list.h"
 

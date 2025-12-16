@@ -1,0 +1,686 @@
+# Blender 5.0.0 MTL File: 'skyworld.blend'
+# www.blender.org
+
+newmtl Black
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.005245 0.005245 0.005245
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Circular
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Circular_baseColor.png
+
+newmtl Circular.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Circular_baseColor.png
+
+newmtl Circular.002
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Circular_baseColor.png
+
+newmtl Circular.003
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Circular_baseColor.png
+
+newmtl Cubic
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Cubic_baseColor.png
+
+newmtl Cubic.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Cubic_baseColor.png
+
+newmtl Cubic.002
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Cubic_baseColor.png
+
+newmtl Cubic.003
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Cubic_baseColor.png
+
+newmtl Dark_Green_Field
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.008975 0.102237 0.005899
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Flowerplant1
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Flowerplant1_baseColor.png
+map_d C:/Flowerplant1_baseColor.png
+
+newmtl Flowerplant1.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Flowerplant1_baseColor.png
+map_d C:/Flowerplant1_baseColor.png
+
+newmtl Flowerplant1.002
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Flowerplant1_baseColor.png
+map_d C:/Flowerplant1_baseColor.png
+
+newmtl Flowerplant1.003
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Flowerplant1_baseColor.png
+map_d C:/Flowerplant1_baseColor.png
+
+newmtl Glass
+Ns 360.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Grass
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Grass_baseColor.png
+map_d C:/Grass_baseColor.png
+
+newmtl Grass.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Grass_baseColor.png
+map_d C:/Grass_baseColor.png
+
+newmtl Grass.002
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Grass_baseColor.png
+map_d C:/Grass_baseColor.png
+
+newmtl Grass.003
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Grass_baseColor.png
+map_d C:/Grass_baseColor.png
+
+newmtl Ground
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.220369 0.056268 0.022728
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Groundlush
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Groundlush_baseColor.png
+map_d C:/Groundlush_baseColor.png
+
+newmtl Groundlush.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Groundlush_baseColor.png
+map_d C:/Groundlush_baseColor.png
+
+newmtl Groundlush.002
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Groundlush_baseColor.png
+map_d C:/Groundlush_baseColor.png
+
+newmtl Groundlush.003
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Groundlush_baseColor.png
+map_d C:/Groundlush_baseColor.png
+
+newmtl Light_Green_Field
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.017221 0.620837 0.037126
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl LowPoly_color
+Ns 31.999836
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/LowPoly_color_baseColor.png
+
+newmtl LowPoly_color.001
+Ns 31.999836
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/LowPoly_color_baseColor.png
+
+newmtl LowPoly_color.002
+Ns 31.999836
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/LowPoly_color_baseColor.png
+
+newmtl LowPoly_color.003
+Ns 31.999836
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/LowPoly_color_baseColor.png
+
+newmtl Material.002
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.087647 0.030085 0.006853
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Material.003
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.087647 0.030085 0.006853
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Material.004
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.087647 0.030085 0.006853
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Material.005
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.087647 0.030085 0.006853
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Path
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800063 0.529902 0.044460
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Pillar2
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Pillar2_baseColor.png
+
+newmtl Pillar2.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Pillar2_baseColor.png
+
+newmtl Pillar2.002
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Pillar2_baseColor.png
+
+newmtl Pillar2.003
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Pillar2_baseColor.png
+
+newmtl Red
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800007 0.032099 0.035814
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Rock
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.242274 0.225740 0.238080
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl White
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Wood
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.207803 0.031931 0.005794
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl floor.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/floor.001_baseColor.jpeg
+map_Ke C:/floor.001_emissive.jpeg
+map_Bump -bm 1.000000 C:/floor.001_normal.png
+
+newmtl floor.002
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/floor.001_baseColor.jpeg
+map_Ke C:/floor.001_emissive.jpeg
+map_Bump -bm 1.000000 C:/floor.001_normal.png
+
+newmtl floor.003
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/floor.001_baseColor.jpeg
+map_Ke C:/floor.001_emissive.jpeg
+map_Bump -bm 1.000000 C:/floor.001_normal.png
+
+newmtl floor.004
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/floor.001_baseColor.jpeg
+map_Ke C:/floor.001_emissive.jpeg
+map_Bump -bm 1.000000 C:/floor.001_normal.png
+
+newmtl initialShadingGroup
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_normal.png
+
+newmtl initialShadingGroup.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_normal.png
+
+newmtl initialShadingGroup.002
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_normal.png
+
+newmtl initialShadingGroup.003
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_normal.png
+
+newmtl initialShadingGroup_0
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_0_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_0_normal.png
+
+newmtl initialShadingGroup_0.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_0_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_0_normal.png
+
+newmtl initialShadingGroup_0.002
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_0_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_0_normal.png
+
+newmtl initialShadingGroup_0.003
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_0_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_0_normal.png
+
+newmtl initialShadingGroup_1
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_1_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_1_normal.png
+
+newmtl initialShadingGroup_1.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_1_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_1_normal.png
+
+newmtl initialShadingGroup_1.002
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_1_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_1_normal.png
+
+newmtl initialShadingGroup_1.003
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_1_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_1_normal.png
+
+newmtl initialShadingGroup_2
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_2_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_2_normal.png
+
+newmtl initialShadingGroup_2.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_2_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_2_normal.png
+
+newmtl initialShadingGroup_2.002
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_2_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_2_normal.png
+
+newmtl initialShadingGroup_2.003
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_2_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_2_normal.png
+
+newmtl initialShadingGroup_3
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_3_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_3_normal.png
+
+newmtl initialShadingGroup_3.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_3_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_3_normal.png
+
+newmtl initialShadingGroup_3.002
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_3_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_3_normal.png
+
+newmtl initialShadingGroup_3.003
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/initialShadingGroup_3_baseColor.png
+map_Bump -bm 1.000000 C:/initialShadingGroup_3_normal.png

@@ -20,7 +20,7 @@ typedef struct
     Uint8       hidden;     /**<if true, don't show mouse or use its inputs*/
 }Mouse;
 
-static Mouse _mouse = {0};
+static Mouse _mouse = {0};  // Initializes with hidden=0 (cursor visible by default)
 
 int gf2d_mouse_hidden()
 {
@@ -34,7 +34,13 @@ void gf2d_mouse_hide()
 
 void gf2d_mouse_show()
 {
-    _mouse.hidden--;
+    if (_mouse.hidden > 0) {
+        _mouse.hidden--;
+    }
+    // Clamp to 0 to prevent underflow
+    if (_mouse.hidden < 0) {
+        _mouse.hidden = 0;
+    }
 }
 
 void gf2d_mouse_set_action(const char *action)

@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include "gf3d_texture.h"
 #include "gf3d_mesh.h"
-#include "entity.h"
+#include "../include/entity.h"
 #include "powerup.h"
 #include "simple_logger.h"
 
@@ -46,12 +46,14 @@ void powerup_spawn_near_player(Entity* player, float map_floor_z, Texture* textu
         default:              ent->color = gfc_color(1, 1, 1, 1); break;
     }
     ent->bounds = mesh->bounds;
-    gfc_box_scale_local(&ent->bounds, ent->scale.x, ent->scale.y, ent->scale.z);
+    float expand = 1.5f; // Expand bounds for easier pickup
+    gfc_box_scale_local(&ent->bounds, ent->scale.x * expand, ent->scale.y * expand, ent->scale.z * expand);
     gfc_box_translate_local(&ent->bounds, ent->position.x, ent->position.y, ent->position.z);
+    ent->static_bounds = 1; // Prevent bounds from being overwritten by collision_update_entity_bounds
+    slog("[POWERUP] Spawned with expanded bounds at (%.2f, %.2f, %.2f)", ent->position.x, ent->position.y, ent->position.z);
     ent->drawShadow = 0;
     ent->doGenericUpdate = 1;
     ent->think = powerup_think;
-    ent->static_bounds = 0;
     //slog("[POWERUP] Spawned type %d in front of player at (%.2f, %.2f, %.2f)", type, ent->position.x, ent->position.y, ent->position.z);
 }
 

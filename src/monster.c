@@ -4,7 +4,7 @@
 #include "simple_logger.h"
 #include "gfc_types.h"
 #include "monster.h"
-#include "entity.h"
+#include "../include/entity.h"
 #include "gfc_input.h"
 
 typedef struct
@@ -28,9 +28,8 @@ static MonsterSystem monster_system = { NULL, 0, 0 };
 void monster_system_close();
 
 void monster_think(Entity *self) {
-    // let game.c control facing based on movement. game work better this way for now
+    // Simplified: let game.c control facing based on movement.
     // Keep rotation values normalized only; no autonomous rotation here.
-    // TODO: maybe move movement here one day
     if (!self) return;
     while (self->rotation.x > 2 * GFC_PI) self->rotation.x -= 2 * GFC_PI;
     while (self->rotation.x < 0) self->rotation.x += 2 * GFC_PI;
@@ -42,7 +41,19 @@ void monster_think(Entity *self) {
 
 void monster_update(Entity *self) {
     if (!self) return;
-    // Generic update can go here if needed
+    // Update player bounds to follow position
+    if (strncmp(self->name, "monster", 7) == 0) {
+        float expand = 1.5f;
+        float boxW = self->scale.x * expand;
+        float boxH = self->scale.y * expand;
+        float boxD = self->scale.z * expand;
+        self->bounds.x = self->position.x - boxW/2.0f;
+        self->bounds.y = self->position.y - boxH/2.0f;
+        self->bounds.z = self->position.z - boxD/2.0f + 2.0f; // Lift Z offset by 0.5 units
+        self->bounds.w = boxW;
+        self->bounds.h = boxH;
+        self->bounds.d = boxD;
+    }
 }
 
 void monster_free_data(Entity *self) {

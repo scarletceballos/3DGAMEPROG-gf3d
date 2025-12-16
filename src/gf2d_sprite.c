@@ -1,3 +1,6 @@
+#include "gfc_color.h"
+
+
 #include <stdalign.h>
 
 #include "simple_logger.h"
@@ -94,6 +97,22 @@ void gf2d_sprite_manager_close()
 
     memset(&gf2d_sprite,0,sizeof(SpriteManager));
     if(__DEBUG)slog("sprite manager closed");
+}
+
+void gf2d_sprite_draw_fullscreen_tint(GFC_Color color)
+{
+    GFC_Vector2D res;
+    res = gf3d_vgraphics_get_view_extent_as_vector2d();
+    SDL_Renderer* renderer = SDL_GetRenderer(SDL_GetWindowSurface(gf3d_vgraphics_get_window()));
+    if (!renderer) return;
+    Uint8 r = (Uint8)(color.r * 255.0f);
+    Uint8 g = (Uint8)(color.g * 255.0f);
+    Uint8 b = (Uint8)(color.b * 255.0f);
+    Uint8 a = (Uint8)(color.a * 255.0f);
+    SDL_SetRenderDrawBlendMode(renderer, SDL_BLENDMODE_BLEND);
+    SDL_SetRenderDrawColor(renderer, r, g, b, a);
+    SDL_Rect rect = {0, 0, (int)res.x, (int)res.y};
+    SDL_RenderFillRect(renderer, &rect);
 }
 
 void gf2d_sprite_manager_init(Uint32 max_sprites)
@@ -431,24 +450,30 @@ void gf2d_sprite_create_vertex_buffer(Sprite *sprite)
     size_t bufferSize;
     VkBuffer stagingBuffer;
     VkDeviceMemory stagingBufferMemory;
-    SpriteVertex vertices[] = {
-        {
-            {0,0},
-            {0,0}
-        },
-        {
-            {(sprite->frameWidth + 1)*2,0},
-            {sprite->frameWidth/((float)sprite->texture->width + 0.01),0}
-        },
-        {
-            {0,(sprite->frameHeight + 1)*2},
-            {0,sprite->frameHeight/((float)sprite->texture->height + 0.01)}
-        },
-        {
-            {(sprite->frameWidth + 1)*2,(sprite->frameHeight+ 1)*2},
-            {sprite->frameWidth/((float)sprite->texture->width + 0.01),sprite->frameHeight/((float)sprite->texture->height + 0.01)}
-        }
-    };
+    SpriteVertex vertices[4];
+    // Top-left
+    vertices[0].vertex.x = 0;
+    vertices[0].vertex.y = 0;
+    vertices[0].texel.x = 0;
+    vertices[0].texel.y = 0;
+
+    // Top-right
+    vertices[1].vertex.x = (sprite->frameWidth + 1) * 2;
+    vertices[1].vertex.y = 0;
+    vertices[1].texel.x = sprite->frameWidth / ((float)sprite->texture->width + 0.01);
+    vertices[1].texel.y = 0;
+
+    // Bottom-left
+    vertices[2].vertex.x = 0;
+    vertices[2].vertex.y = (sprite->frameHeight + 1) * 2;
+    vertices[2].texel.x = 0;
+    vertices[2].texel.y = sprite->frameHeight / ((float)sprite->texture->height + 0.01);
+
+    // Bottom-right
+    vertices[3].vertex.x = (sprite->frameWidth + 1) * 2;
+    vertices[3].vertex.y = (sprite->frameHeight + 1) * 2;
+    vertices[3].texel.x = sprite->frameWidth / ((float)sprite->texture->width + 0.01);
+    vertices[3].texel.y = sprite->frameHeight / ((float)sprite->texture->height + 0.01);
     bufferSize = sizeof(SpriteVertex) * 4;
     
     gf3d_buffer_create(bufferSize, VK_BUFFER_USAGE_TRANSFER_SRC_BIT, VK_MEMORY_PROPERTY_HOST_VISIBLE_BIT | VK_MEMORY_PROPERTY_HOST_COHERENT_BIT, &stagingBuffer, &stagingBufferMemory);

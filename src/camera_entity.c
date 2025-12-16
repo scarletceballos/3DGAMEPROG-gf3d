@@ -3,20 +3,14 @@
 #include "gfc_input.h"
 #include "gf3d_camera.h"
 #include "camera_entity.h"
-#include "entity.h"
+#include "../include/entity.h"
 #include "gfc_types.h"
 #include "gfc_vector.h"
 #include "gfc_matrix.h"
+#include "main_menu.h"
 
 // global camera entity reference
 static Entity* g_camera_entity = NULL;
-
-typedef struct {
-    Entity* target;
-    float followHeight;
-    float followDistance;
-    float angle;
-} CameraEntityData;
 
 void camera_entity_free(Entity *self) {
     CameraEntityData *data;
@@ -45,8 +39,11 @@ void camera_entity_think(Entity *self) {
     );
     gfc_vector3d_copy(self->position, desired);
 
-    // Look at the target's current position
+    // Look at the target; in the main menu, tilt up to catch the falling entities
     GFC_Vector3D lookTarget = data->target->position;
+    if (main_menu_get_state() == GAME_STATE_MAIN_MENU) {
+        lookTarget.z += 25.0f;
+    }
     gf3d_camera_set_position(self->position);
     gf3d_camera_look_at(lookTarget, &self->position);
 }

@@ -9,6 +9,8 @@ typedef struct {
     float duration;
     float rise_height;
     int   active;
+    float vx; // velocity X for movement
+    float vy; // velocity Y for movement
 } IceAreaData;
 
 // Spawns an ice area at a random position/size

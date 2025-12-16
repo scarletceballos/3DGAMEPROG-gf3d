@@ -53,6 +53,14 @@ typedef struct Entity_S
     void            *data;
     Uint8           static_bounds; // If set, collision_update_entity_bounds will not overwrite bounds
 
+    int can_jump; // 1 = can jump, 0 = jump suppressed (sticky effect)
+
+    // Custom fields for gameplay/animation
+    float custom_float1;
+
+    // Universal health for all entities
+    int health;
+
 } Entity;
 
 

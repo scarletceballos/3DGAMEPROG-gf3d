@@ -80,6 +80,12 @@ void gf2d_draw_diamond(GFC_Vector2D center, int radius, GFC_Color color);
  */
 void gf2d_draw_line(GFC_Vector2D p1,GFC_Vector2D p2, GFC_Color color);
 
+// Renderer access required by gf2d_draw implementation
+// Provided by src/gf2d_graphics_renderer.c
+struct SDL_Renderer;
+struct SDL_Renderer* gf2d_graphics_get_renderer(void);
+void gf2d_graphics_set_renderer(struct SDL_Renderer* r);
+
 /**
  * @brief use the bezier algorithm to render a curve
  * @param p0 starting point

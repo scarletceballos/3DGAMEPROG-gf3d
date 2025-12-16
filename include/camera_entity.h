@@ -6,6 +6,16 @@
 #include "gfc_types.h"
 
 /**
+ * @brief Camera entity data structure for accessing camera parameters
+ */
+typedef struct {
+    Entity* target;
+    float followHeight;
+    float followDistance;
+    float angle;
+} CameraEntityData;
+
+/**
  * @brief create a new camera entity that follows a target
  * @param position initial camera position
  * @param target the entity to follow

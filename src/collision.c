@@ -111,9 +111,19 @@ void collision_resolve_entity_overlap(Entity* entity1, Entity* entity2)
         GFC_Vector3D push;
         gfc_vector3d_scale(push, separation, pushDistance);
         
-        gfc_vector3d_add(entity1->position, entity1->position, push);
-        gfc_vector3d_sub(entity2->position, entity2->position, push);
-        
+        // Only move non-static entities
+        if (entity1->static_bounds && entity2->static_bounds) return;
+        if (entity1->static_bounds) {
+            // Only move entity2
+            gfc_vector3d_sub(entity2->position, entity2->position, push);
+        } else if (entity2->static_bounds) {
+            // Only move entity1
+            gfc_vector3d_add(entity1->position, entity1->position, push);
+        } else {
+            // Move both
+            gfc_vector3d_add(entity1->position, entity1->position, push);
+            gfc_vector3d_sub(entity2->position, entity2->position, push);
+        }
         slog("Collision resolved between entities");
     }
 }

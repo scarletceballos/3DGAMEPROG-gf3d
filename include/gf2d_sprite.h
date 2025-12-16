@@ -1,3 +1,10 @@
+#include "gfc_color.h"
+
+/**
+ * @brief Draw a fullscreen colored rectangle as a tint overlay
+ * @param color The color and alpha of the tint
+ */
+void gf2d_sprite_draw_fullscreen_tint(GFC_Color color);
 #ifndef __GF2D_SPRITE_H__
 #define __GF2D_SPRITE_H__
 
