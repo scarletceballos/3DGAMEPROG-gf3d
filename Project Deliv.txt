@@ -1,0 +1,46 @@
+ORDER OF THINGS LEFT TO GET DONE: (Data Driven Programming requried)
+
+o Make skybox
+
+▪ A Main Menu / Landing Screen - The game experience should be self contained
+Fix going back to main menu
+countdown black screen -> fade
+jump pad needs umlimited jumping?
+
+
+▪ Animation
+
+▪ Multiple levels Loading / entity stats from Config, make shortcuts to skip levels, reset stats and score for every map change
+Second level:
+o Snowglobe map
+o calculate model to get entities to bounce off
+o fixed areas to slide, small campfires that bounce the player off
+
+Third Level:
+o 4-5 big map platforms 
+o even more platforms
+o lava that bounces and stuns the player
+
+FINAL REQ:
+▪ Custom Pipeline (Approval Needed)
+▪ Custom Research Component  ( BSP, AI , etc)  (Approval Needed)
+▪ develop a tool chain  / content editor for your project
+
+---------------------------------------
+
+Extra/Fix:
+main menu:
+o Camera at right of player angled (a close 25 degree to the left pointed at the player)
+o Player and entities of specific map (map1 entities if none selected) falling down, entities do a slow spin to emphasize fall, at least 1 entity will fall inbetween player and camera
+o When the player selects a map, the sky box, enviroment (players and entities in sky will be too far up for the map to be seen), entities of map specific will replace the position of whatever was the last entities falling with player
+o after player selects, they must select again to activate the conformation ui, a semi transparent black background with text confirming if player wants to start playing the map
+o after confirming, begin spawning entities of the map on the map, the player only will fall down to the center of the map, those entities will be destroyed after the countdown timer
+o while the player is falling to the gameplay map, make sure the camera is following the player and transition the view from the close up main menu position to the gameplay position we have always had
+
+Visuals:
+o Knockback trails
+o Various impact effects: particle bursts, screen shake(?), etc
+
+Display:
+▪ Auto find resolution for fullscreen
+▪ Sandbox mode
